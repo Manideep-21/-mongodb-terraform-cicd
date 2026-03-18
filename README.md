@@ -1,1 +1,1 @@
-# -mongodb-terraform-cicd
+# mongodb-terraform-cicd
